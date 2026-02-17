@@ -1,0 +1,625 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#050607" />
+
+  <title>CIANIGROUP — Siti Web Premium per Aziende e Professionisti</title>
+  <meta name="description" content="CIANIGROUP realizza siti web premium pronti in 48 ore per aziende e professionisti italiani. Strategia, metodo e conversione. Prenota una call riservata." />
+
+  <meta property="og:title" content="CIANIGROUP — Siti Web Premium" />
+  <meta property="og:description" content="Siti web premium pronti in 48 ore. Metodo, velocità e controllo. Prenota una call riservata." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/hero-poster.jpg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css" />
+  <script defer src="app.js"></script>
+
+  <!-- Schema base: Organization + LocalBusiness -->
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"LocalBusiness",
+    "name":"CIANIGROUP",
+    "url":"https://example.com",
+    "logo":"https://example.com/assets/logo.png",
+    "areaServed":"IT",
+    "address":{
+      "@type":"PostalAddress",
+      "streetAddress":"Neópolis, Via Appia Nuova",
+      "addressLocality":"Ciampino",
+      "addressRegion":"RM",
+      "addressCountry":"IT"
+    },
+    "description":"CIANIGROUP supporta aziende e professionisti italiani con siti web premium e servizi digitali complementari."
+  }
+  </script>
+</head>
+
+<body>
+  <div class="bg-ambient" aria-hidden="true"></div>
+  <div class="bg-noise" aria-hidden="true"></div>
+
+  <a class="skip-link" href="#main">Salta al contenuto</a>
+
+  <!-- NAV -->
+  <header class="nav">
+    <div class="container nav__inner">
+      <a class="brand" href="#top" aria-label="CIANIGROUP Home">
+        <img src="assets/logo.png" alt="Logo CIANIGROUP" class="brand__logo" />
+        <span class="brand__name">CIANIGROUP</span>
+      </a>
+
+      <button class="nav__burger" type="button" aria-label="Apri menu" aria-expanded="false" aria-controls="navPanel">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav__links" aria-label="Menu principale">
+        <a href="#servizi">Servizi</a>
+        <a href="#metodo">Metodo</a>
+        <a href="#risultati">Risultati</a>
+        <a href="#team">Team</a>
+        <a href="#dove">Dove</a>
+        <a href="#contatti">Contatti</a>
+        <a href="servizi.html">Pagina Servizi</a>
+      </nav>
+
+      <div class="nav__cta">
+        <a class="btn btn--primary" href="#" data-calendly>Prenota call riservata</a>
+      </div>
+    </div>
+
+    <!-- Mobile panel -->
+    <div id="navPanel" class="navpanel" hidden>
+      <div class="navpanel__inner">
+        <a href="#servizi" class="navpanel__link">Servizi</a>
+        <a href="#metodo" class="navpanel__link">Metodo</a>
+        <a href="#risultati" class="navpanel__link">Risultati</a>
+        <a href="#team" class="navpanel__link">Team</a>
+        <a href="#dove" class="navpanel__link">Dove siamo</a>
+        <a href="#contatti" class="navpanel__link">Contatti</a>
+        <a href="servizi.html" class="navpanel__link">Pagina Servizi</a>
+        <div class="navpanel__divider"></div>
+        <a class="btn btn--primary btn--full" href="#" data-calendly>Prenota call riservata</a>
+        <p class="navpanel__hint">20 minuti • senza impegno • valutazione iniziale</p>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- HERO -->
+    <section id="top" class="hero">
+      <div class="container hero__grid">
+        <div class="hero__copy reveal">
+          <div class="pill hero__pill">
+            <span class="pill__dot" aria-hidden="true"></span>
+            <span>Italia • Aziende & Professionisti • Metodo e velocità</span>
+          </div>
+
+          <h1 class="h1 hero__title">
+            Siti web premium per aziende e professionisti italiani.
+          </h1>
+
+          <p class="lead hero__lead">
+            Strategia, design e sviluppo in un processo rapido e rigoroso.
+            Progettiamo esperienze essenziali, veloci e credibili — pensate per generare richieste qualificate.
+          </p>
+        </div>
+
+        <div class="hero__media reveal">
+          <div class="video-card">
+            <video class="video-card__video" autoplay muted loop playsinline preload="metadata" poster="assets/hero-poster.jpg">
+              <source src="assets/hero.mp4" type="video/mp4" />
+            </video>
+            <div class="video-card__overlay" aria-hidden="true"></div>
+
+            <button class="video-card__toggle" type="button" aria-label="Pausa video" data-video-toggle>
+              <span class="icon" aria-hidden="true">⏸</span>
+            </button>
+
+            <div class="video-card__caption">
+              <span class="caption__title">Presentazione CIANIGROUP</span>
+              <span class="caption__sub">Chi siamo e come lavoriamo (60–90s)</span>
+            </div>
+          </div>
+
+          <div class="hero__ctaBelow">
+            <a class="btn btn--primary btn--full" href="#" data-calendly>Prenota una call riservata</a>
+            <p class="tiny muted">20 minuti • senza impegno • valutazione iniziale</p>
+          </div>
+
+          <p class="tiny muted hero__microNote">
+            Focus: siti web. Su richiesta integriamo e-commerce, CRM & software, social, video, email marketing, SEO, AI & automazioni, chatbot.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- METRICS -->
+    <section class="section" aria-label="Risultati numerici">
+      <div class="container">
+        <div class="section__head reveal">
+          <div class="pill"><span class="pill__dot" aria-hidden="true"></span><span>Risultati</span></div>
+          <h2 class="h2">Risultati misurabili. Impatto concreto.</h2>
+          <p class="muted">Dati aggiornati al mese corrente. Contesto e dettagli disponibili in call.</p>
+        </div>
+
+        <div class="stats-grid">
+          <article class="card stat reveal" data-counter data-target="400" data-suffix="+">
+            <div class="stat__icon" aria-hidden="true"></div>
+            <div class="stat__value"><span data-count>0</span></div>
+            <div class="stat__label">Aziende e professionisti supportati</div>
+            <div class="stat__note">Progetti e supporto operativo</div>
+          </article>
+
+          <article class="card stat reveal" data-counter data-target="40000" data-prefix="€">
+            <div class="stat__icon" aria-hidden="true"></div>
+            <div class="stat__value"><span data-count>0</span></div>
+            <div class="stat__label">Valore complessivo dei progetti realizzati</div>
+            <div class="stat__note">Consuntivi interni</div>
+          </article>
+
+          <article class="card stat reveal" data-counter data-target="500" data-suffix="+">
+            <div class="stat__icon" aria-hidden="true"></div>
+            <div class="stat__value"><span data-count>0</span></div>
+            <div class="stat__label">Progetti consegnati</div>
+            <div class="stat__note">Standard elevato, tempi rapidi</div>
+          </article>
+        </div>
+
+        <div class="cta-strip reveal">
+          <div>
+            <h3 class="h3">Vuoi capire cosa conviene fare nel tuo caso?</h3>
+            <p class="muted">Prenota una call e ti diamo una direzione chiara.</p>
+          </div>
+          <a class="btn btn--primary" href="#" data-calendly>Prenota la call</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- OFFER: WEBSITES 48H -->
+    <section class="section" id="offerta-siti">
+      <div class="container">
+        <div class="section__head reveal">
+          <div class="pill"><span class="pill__dot" aria-hidden="true"></span><span>Offerta</span></div>
+          <h2 class="h2">Siti web vetrina premium, pronti in 48 ore.</h2>
+          <p class="muted">
+            Dopo una call conoscitiva, realizziamo un sito vetrina pronto all’uso in sole 48 ore:
+            essenziale, veloce e curato nei dettagli. Ideale per autorevolezza, conversione e presenza online.
+          </p>
+          <p class="tiny muted">
+            Nota: le 48 ore decorrono dalla conferma dei contenuti/materiali minimi concordati in call.
+          </p>
+        </div>
+
+        <div class="cards-grid">
+          <article class="card reveal">
+            <h3 class="h3">Autorevolezza immediata</h3>
+            <p class="muted">Impatto professionale, tono coerente e struttura chiara in pochi secondi.</p>
+          </article>
+          <article class="card reveal">
+            <h3 class="h3">Conversione e contatti</h3>
+            <p class="muted">CTA e percorsi progettati per guidare l’utente verso l’azione.</p>
+          </article>
+          <article class="card reveal">
+            <h3 class="h3">Presenza online solida</h3>
+            <p class="muted">Mobile-first, performance e misurazione delle azioni chiave.</p>
+          </article>
+        </div>
+
+        <div class="cta-strip reveal">
+          <div>
+            <h3 class="h3">Vuoi verificare se le 48 ore sono fattibili per te?</h3>
+            <p class="muted">In call definiamo perimetro e priorità.</p>
+          </div>
+          <a class="btn btn--primary" href="#" data-calendly>Prenota la call</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES (brief list) -->
+    <section id="servizi" class="section">
+      <div class="container">
+        <div class="section__head reveal">
+          <div class="pill"><span class="pill__dot" aria-hidden="true"></span><span>Servizi</span></div>
+          <h2 class="h2">Servizi complementari per una presenza digitale completa.</h2>
+          <p class="muted">
+            Il focus è la realizzazione di siti web premium. Quando utile, integriamo servizi selezionati per amplificare risultati e coerenza.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <article class="card service reveal">
+            <h3 class="h3">Siti Web</h3>
+            <p class="muted">Vetrine premium, mobile-first, conversion-ready. Possibile consegna in 48 ore (con materiali minimi confermati).</p>
+            <div class="card__actions">
+              <a class="btn btn--ghost" href="servizi.html#siti-web">Dettagli</a>
+              <a class="btn btn--primary" href="#" data-calendly>Call</a>
+            </div>
+          </article>
+
+          <article class="card service reveal">
+            <h3 class="h3">E-commerce</h3>
+            <p class="muted">Store ordinati, checkout fluido, pagine prodotto efficaci e impostazione misurabile.</p>
+            <div class="card__actions">
+              <a class="btn btn--ghost" href="servizi.html#ecommerce">Dettagli</a>
+              <a class="btn btn--primary" href="#" data-calendly>Call</a>
+            </div>
+          </article>
+
+          <article class="card service reveal">
+            <h3 class="h3">CRM & Software</h3>
+            <p class="muted">Contatti, pipeline, follow-up e processi: ordine, controllo e standard operativi.</p>
+            <div class="card__actions">
+              <a class="btn btn--ghost" href="servizi.html#crm-software">Dettagli</a>
+              <a class="btn btn--primary" href="#" data-calendly>Call</a>
+            </div>
+          </article>
+
+          <article class="card service reveal">
+            <h3 class="h3">Gestione Social</h3>
+            <p class="muted">Presenza coerente, contenuti curati e posizionamento professionale.</p>
+            <div class="card__actions">
+              <a class="btn btn--ghost" href="servizi.html#social">Dettagli</a>
+              <a class="btn btn--primary" href="#" data-calendly>Call</a>
+            </div>
+          </article>
+
+          <article class="card service reveal">
+            <h3 class="h3">Produzione Video</h3>
+            <p class="muted">Video per autorevolezza e conversione: sito, social e campagne.</p>
+            <div class="card__actions">
+              <a class="btn btn--ghost" href="servizi.html#video">Dettagli</a>
+              <a class="btn btn--primary" href="#" data-calendly>Call</a>
+            </div>
+          </article>
+
+          <article class="card service reveal">
+            <h3 class="h3">SEO, Email, AI & Chatbot</h3>
+            <p class="muted">Ottimizzazione e automazioni per aumentare qualità e continuità nel tempo.</p>
+            <div class="card__actions">
+              <a class="btn btn--ghost" href="servizi.html#seo">Dettagli</a>
+              <a class="btn btn--primary" href="#" data-calendly>Call</a>
+            </div>
+          </article>
+
+          <article class="card service reveal service--cta">
+            <h3 class="h3">Preferisci una roadmap chiara?</h3>
+            <p class="muted">In call definiamo priorità, soluzione e prossimo step.</p>
+            <a class="btn btn--primary btn--full" href="#" data-calendly>Prenota la call riservata</a>
+          </article>
+        </div>
+
+        <div class="cta-strip reveal">
+          <div>
+            <h3 class="h3">Vuoi il dettaglio completo dei servizi?</h3>
+            <p class="muted">Pagina servizi super approfondita, con cosa include ogni soluzione.</p>
+          </div>
+          <a class="btn btn--ghost" href="servizi.html">Vai alla pagina servizi</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- METHOD -->
+    <section id="metodo" class="section">
+      <div class="container">
+        <div class="section__head reveal">
+          <div class="pill"><span class="pill__dot" aria-hidden="true"></span><span>Metodo</span></div>
+          <h2 class="h2">Un metodo chiaro, rapido e controllato.</h2>
+          <p class="muted">Ogni progetto nasce dall’ascolto e viene guidato da strategia e priorità. Nessuna improvvisazione.</p>
+        </div>
+
+        <div class="steps">
+          <article class="card step reveal">
+            <div class="step__k">Step 1</div>
+            <h3 class="h3">Call conoscitiva</h3>
+            <p class="muted">Obiettivi, contesto, pubblico, vincoli. Definiamo cosa significa “successo”.</p>
+          </article>
+
+          <article class="card step reveal">
+            <div class="step__k">Step 2</div>
+            <h3 class="h3">Elaborazione dei dati</h3>
+            <p class="muted">Analisi e sintesi: messaggi chiave, struttura e scelte che impattano davvero.</p>
+          </article>
+
+          <article class="card step reveal">
+            <div class="step__k">Step 3</div>
+            <h3 class="h3">Soluzioni presentate</h3>
+            <p class="muted">Proposta chiara: approccio, deliverable e roadmap. Zero tecnicismi inutili.</p>
+          </article>
+
+          <article class="card step reveal">
+            <div class="step__k">Step 4</div>
+            <h3 class="h3">Approvazione</h3>
+            <p class="muted">Allineamento su perimetro, materiali e tempistiche. Tutto definito prima di partire.</p>
+          </article>
+
+          <article class="card step reveal">
+            <div class="step__k">Step 5</div>
+            <h3 class="h3">Realizzazione</h3>
+            <p class="muted">Esecuzione e controlli qualità. Consegna pronta all’uso e coerente con gli obiettivi.</p>
+          </article>
+        </div>
+
+        <div class="cta-strip reveal">
+          <div>
+            <h3 class="h3">Vuoi una valutazione iniziale riservata?</h3>
+            <p class="muted">20 minuti per definire priorità e direzione.</p>
+          </div>
+          <a class="btn btn--primary" href="#" data-calendly>Prenota la call</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- RESULTS -->
+    <section id="risultati" class="section">
+      <div class="container">
+        <div class="section__head reveal">
+          <div class="pill"><span class="pill__dot" aria-hidden="true"></span><span>Risultati</span></div>
+          <h2 class="h2">Risultati reali, raccontati da chi ci ha scelto.</h2>
+          <p class="muted">Preferiamo parlare attraverso l’esperienza dei clienti. Contesto e obiettivi vengono condivisi in call.</p>
+        </div>
+
+        <div class="map-grid">
+          <div class="card reveal">
+            <h3 class="h3">Video testimonianza</h3>
+            <p class="muted">Psicoterapeuta: risultati ottenuti combinando più servizi in un’unica strategia.</p>
+
+            <div class="video-card video-card--testimonial">
+              <!-- Sostituisci con il tuo file reale -->
+              <video class="video-card__video" controls playsinline preload="metadata" poster="assets/testimonial-poster.jpg">
+                <source src="assets/testimonial-psico.mp4" type="video/mp4" />
+              </video>
+              <div class="video-card__overlay" aria-hidden="true"></div>
+              <div class="video-card__caption">
+                <span class="caption__title">Testimonianza cliente</span>
+                <span class="caption__sub">Strategia integrata, percorso chiaro</span>
+              </div>
+            </div>
+
+            <div class="card__actions">
+              <a class="btn btn--primary btn--full" href="#" data-calendly>Prenota una call riservata</a>
+            </div>
+
+            <p class="tiny muted">I risultati variano in base a settore, obiettivi e contesto.</p>
+          </div>
+
+          <div class="card reveal">
+            <h3 class="h3">Recensioni</h3>
+            <p class="muted">Tre feedback sintetici. In call possiamo condividere contesto e obiettivi.</p>
+
+            <div class="reviews">
+              <article class="review">
+                <p class="muted">“CIANIGROUP ha realizzato un sito essenziale e autorevole. Struttura chiara e richiesta contatto immediata.”</p>
+                <p class="tiny muted"><strong>Avvocato</strong> — Sito web</p>
+              </article>
+
+              <article class="review">
+                <p class="muted">“Tono istituzionale, design pulito e ottima esperienza mobile. Il risultato ci rappresenta davvero.”</p>
+                <p class="tiny muted"><strong>Avvocato</strong> — Sito web</p>
+              </article>
+
+              <article class="review">
+                <p class="muted">“Processo ordinato e tempi rapidi. Oltre all’estetica, abbiamo apprezzato chiarezza e conversione.”</p>
+                <p class="tiny muted"><strong>Azienda</strong> — Sito web</p>
+              </article>
+            </div>
+
+            <div class="card__actions">
+              <a class="btn btn--primary btn--full" href="#" data-calendly>Prenota una call riservata</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TEAM -->
+    <section id="team" class="section">
+      <div class="container">
+        <div class="section__head reveal">
+          <div class="pill"><span class="pill__dot" aria-hidden="true"></span><span>Team</span></div>
+          <h2 class="h2">Il team CIANIGROUP</h2>
+          <p class="muted">Un team agile, con un metodo rigoroso. Cura del dettaglio e standard costanti.</p>
+        </div>
+
+        <div class="team-grid team-grid--improved">
+          <article class="card person reveal">
+            <div class="person__head">
+              <div class="avatar" aria-hidden="true"></div>
+              <div>
+                <div class="person__role">Founder / Strategy</div>
+                <h3 class="h3">Nome Cognome</h3>
+              </div>
+            </div>
+            <p class="muted">Direzione strategica, posizionamento e priorità. Guida del progetto end-to-end.</p>
+          </article>
+
+          <article class="card person reveal">
+            <div class="person__head">
+              <div class="avatar" aria-hidden="true"></div>
+              <div>
+                <div class="person__role">Project Manager</div>
+                <h3 class="h3">Nome Cognome</h3>
+              </div>
+            </div>
+            <p class="muted">Coordinamento tempi e deliverable. Processo ordinato e consegna controllata.</p>
+          </article>
+
+          <article class="card person reveal">
+            <div class="person__head">
+              <div class="avatar" aria-hidden="true"></div>
+              <div>
+                <div class="person__role">UI/UX</div>
+                <h3 class="h3">Nome Cognome</h3>
+              </div>
+            </div>
+            <p class="muted">Design e UX mobile-first. Gerarchie, leggibilità e percorso verso l’azione.</p>
+          </article>
+
+          <article class="card person reveal">
+            <div class="person__head">
+              <div class="avatar" aria-hidden="true"></div>
+              <div>
+                <div class="person__role">Development</div>
+                <h3 class="h3">Nome Cognome</h3>
+              </div>
+            </div>
+            <p class="muted">Sviluppo e performance. Implementazione pulita e controlli qualità.</p>
+          </article>
+
+          <article class="card person reveal">
+            <div class="person__head">
+              <div class="avatar" aria-hidden="true"></div>
+              <div>
+                <div class="person__role">Automation / CRM</div>
+                <h3 class="h3">Nome Cognome</h3>
+              </div>
+            </div>
+            <p class="muted">Automazioni e sistemi: efficienza, controllo e customer experience.</p>
+          </article>
+        </div>
+
+        <div class="cta-strip reveal">
+          <div>
+            <h3 class="h3">Vuoi parlare con noi direttamente?</h3>
+            <p class="muted">Prenota una call riservata.</p>
+          </div>
+          <a class="btn btn--primary" href="#" data-calendly>Prenota</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHERE -->
+    <section id="dove" class="section">
+      <div class="container">
+        <div class="section__head reveal">
+          <div class="pill"><span class="pill__dot" aria-hidden="true"></span><span>Dove siamo</span></div>
+          <h2 class="h2">Neópolis — Via Appia Nuova, Ciampino</h2>
+          <p class="muted">Lavoriamo in tutta Italia. Incontri in sede disponibili su appuntamento.</p>
+        </div>
+
+        <div class="map-grid">
+          <div class="card reveal">
+            <h3 class="h3">Sede</h3>
+            <p class="muted">CIANIGROUP • Neópolis • Via Appia Nuova • Ciampino (RM)</p>
+            <ul class="list">
+              <li>Riceviamo su appuntamento</li>
+              <li>Call remote disponibili</li>
+              <li>Progetti nazionali (Italia)</li>
+            </ul>
+            <div class="card__actions">
+              <a class="btn btn--primary btn--full" href="#" data-calendly>Prenota un incontro</a>
+              <a class="btn btn--ghost btn--full" href="https://www.google.com/maps?q=Neopolis%20Appia%20Nuova%20Ciampino" target="_blank" rel="noopener noreferrer">Apri su Maps</a>
+            </div>
+          </div>
+
+          <div class="card reveal map-card">
+            <iframe
+              title="Mappa Neópolis Appia Nuova Ciampino"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              src="https://www.google.com/maps?q=Neopolis%20Appia%20Nuova%20Ciampino&output=embed">
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contatti" class="section">
+      <div class="container">
+        <div class="section__head reveal">
+          <div class="pill"><span class="pill__dot" aria-hidden="true"></span><span>Contatti</span></div>
+          <h2 class="h2">Prenota la call. Definiamo priorità e prossimo step.</h2>
+          <p class="muted">Calendly è il percorso principale. Il form è un’alternativa rapida.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="card reveal">
+            <h3 class="h3">Prenota su Calendly</h3>
+            <p class="muted">20 minuti: inquadramento → direzione → prossimi step.</p>
+            <a class="btn btn--primary btn--full" href="#" data-calendly>Prenota la call riservata</a>
+            <p class="tiny muted">Si apre la pagina di prenotazione.</p>
+          </div>
+
+          <div class="card reveal">
+            <h3 class="h3">Richiesta rapida (opzionale)</h3>
+            <p class="muted">Se preferisci, lasciaci i dati: al termine apriamo Calendly per prenotare.</p>
+
+            <form class="form" id="leadForm" novalidate>
+              <div class="form__row">
+                <label>Nome<input name="name" type="text" required minlength="2" autocomplete="name"/></label>
+                <label>Email<input name="email" type="email" required autocomplete="email"/></label>
+              </div>
+
+              <label>Obiettivo
+                <select name="goal" required>
+                  <option value="" selected disabled>Seleziona</option>
+                  <option>Sito web (48 ore)</option>
+                  <option>Restyling sito web</option>
+                  <option>E-commerce</option>
+                  <option>CRM & Software</option>
+                  <option>Gestione Social</option>
+                  <option>Produzione Video</option>
+                  <option>Email Marketing</option>
+                  <option>SEO</option>
+                  <option>AI & Automazioni</option>
+                  <option>Chatbot</option>
+                </select>
+              </label>
+
+              <label>Messaggio<textarea name="message" rows="4" required placeholder="Descrivi in 1–2 righe l’obiettivo."></textarea></label>
+
+              <button class="btn btn--primary btn--full" type="submit">Invia e prenota</button>
+              <p class="form__status" role="status" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container footer__grid">
+        <div>
+          <div class="brand">
+            <img src="assets/logo.png" alt="Logo CIANIGROUP" class="brand__logo" />
+            <span class="brand__name">CIANIGROUP</span>
+          </div>
+          <p class="tiny muted">Italia • Siti web premium • Servizi digitali complementari</p>
+        </div>
+
+        <div class="footer__links">
+          <a href="#servizi">Servizi</a>
+          <a href="#metodo">Metodo</a>
+          <a href="#risultati">Risultati</a>
+          <a href="#dove">Dove siamo</a>
+          <a href="#contatti">Contatti</a>
+          <a href="servizi.html">Pagina Servizi</a>
+        </div>
+
+        <div class="footer__cta">
+          <a class="btn btn--ghost" href="#" data-calendly>Prenota la call</a>
+          <p class="tiny muted">Email: <span class="mono">info@cianigroup.it</span> (placeholder)</p>
+        </div>
+      </div>
+
+      <div class="container footer__bottom">
+        <span class="tiny muted">© <span id="year"></span> CIANIGROUP. Tutti i diritti riservati.</span>
+      </div>
+    </footer>
+  </main>
+
+  <!-- Sticky mobile CTA (obiettivo: Calendly) -->
+  <div class="sticky-cta" data-sticky-cta hidden>
+    <a class="btn btn--primary" href="#" data-calendly>Prenota la call</a>
+  </div>
+
+  <button class="fab" type="button" aria-label="Torna su" data-backtop hidden>↑</button>
+</body>
+</html>
